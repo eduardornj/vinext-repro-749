@@ -1,0 +1,10 @@
+{
+  "name": "vinext-repro-749",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vinext dev",
+    "build": "vinext build",
+    "deploy": "vinext deploy"
+  }
+}
